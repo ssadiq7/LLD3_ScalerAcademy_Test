@@ -1,6 +1,11 @@
 package com.example.scaler.repositories;
 
-public interface LearnerQuestionResponseRepository {
+import com.example.scaler.models.LearnerQuestionResponse;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface LearnerQuestionResponseRepository extends JpaRepository<LearnerQuestionResponse, Long> {
 
 
 }
